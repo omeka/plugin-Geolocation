@@ -63,6 +63,19 @@ div#geolocation {
     /* Top padding spaces the content of a popup with no header. A header
        cancels it with a negative margin so it still bleeds to the edge. */
     padding: 13px 20px 0;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.geolocation-popup a {
+    max-height: 40%;
+    display: block;
+}
+
+.geolocation-popup a img {
+    width: auto;
+    max-height: 100%;
 }
 
 /* The wrapper provides the bottom spacing, so the last element, and whatever

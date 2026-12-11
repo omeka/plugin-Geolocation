@@ -27,7 +27,6 @@
    square before the image loads. Leaflet then sizes and pans the popup once,
    instead of again when the image arrives. */
 .layout-geolocation-map .geolocation-popup .exhibit-item-link img {
-    width: 100%;
     aspect-ratio: 1 / 1;
 }
 
@@ -46,4 +45,10 @@
 .layout-geolocation-map .geolocation-sequence-nav button:disabled {
     opacity: 0.4;
     cursor: not-allowed;
+}
+
+.geolocation-popup .exhibit-item-caption {
+    overflow-y: auto;
+    padding-right: 10px;
+    margin-right: -10px;
 }
