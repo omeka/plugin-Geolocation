@@ -879,10 +879,16 @@ class GeolocationPlugin extends Omeka_Plugin_AbstractPlugin
         );
 
         // Make the locations file.
+        $includePrivate = $job->getStaticSite()->getDataValue('include_private');
         $locationRows = get_db()->getTable('Location')->findAll();
         $locations = [];
         foreach ($locationRows as $locationRow) {
             $item = get_db()->getTable('Item')->find($locationRow->item_id);
+            // There is no item when it was deleted. Leave out private items when
+            // the export does, since their pages aren't exported.
+            if (!$item || (!$includePrivate && !$item->public)) {
+                continue;
+            }
             $locations[] = $this->_locationToStaticSiteExportArray($locationRow, $item);
         }
         $job->makeFile('content/geolocation/geolocation_locations.json', json_encode($locations));
@@ -956,9 +962,15 @@ class GeolocationPlugin extends Omeka_Plugin_AbstractPlugin
         $frontMatterExhibitPage['js'][] = 'vendor/leaflet/leaflet.js';
         $frontMatterExhibitPage['js'][] = 'vendor/omeka-geolocation/geolocation-locations.js';
 
+        $includePrivate = $job->getStaticSite()->getDataValue('include_private');
         $locations = [];
         foreach ($attachments as $attachment) {
             $item = $attachment->getItem();
+            // There is no item when it was deleted. Leave out private items when
+            // the export does, since their pages aren't exported.
+            if (!$item || (!$includePrivate && !$item->public)) {
+                continue;
+            }
             $itemLocations = get_db()->getTable('Location')->findBy(['item_id' => $item->id]);
             foreach ($itemLocations as $location) {
                 $locations[] = $this->_locationToStaticSiteExportArray($location, $item);
