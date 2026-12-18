@@ -538,11 +538,13 @@ OmekaMapBrowse.prototype = {
             var thumbLink = jQuery('<a>').addClass('view-item').attr('href', locationData.itemUrl).append(img);
             popup.append(jQuery('<div class="geolocation-popup-thumbnail">').append(thumbLink));
         }
+        var metaContainer = jQuery('<div class="geolocation-popup-meta">');
         var titleLink = jQuery('<a>').addClass('view-item').attr('href', locationData.itemUrl).text(locationData.title);
-        popup.append(jQuery('<div class="geolocation-popup-title">').append(titleLink));
+        metaContainer.append(jQuery('<div class="geolocation-popup-title">').append(titleLink));
         if (locationData.snippet) {
-            popup.append(jQuery('<p class="geolocation-popup-description">').text(locationData.snippet));
+            metaContainer.append(jQuery('<p class="geolocation-popup-description">').text(locationData.snippet));
         }
+        popup.append(metaContainer);
         return popup[0];
     }
 };

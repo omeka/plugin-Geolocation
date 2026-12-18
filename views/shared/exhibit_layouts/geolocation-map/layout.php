@@ -22,7 +22,7 @@ foreach ($attachments as $attachment):
         // Prefer the file's configured alt, falling back to the item title (matching
         // the browse map); file_image otherwise leaves alt blank.
         $alt = $file->getAltText() ?: $title;
-        $thumbnail = exhibit_builder_link_to_exhibit_item(file_image('square_thumbnail', ['alt' => $alt], $file), [], $item);
+        $thumbnail = exhibit_builder_link_to_exhibit_item(file_image('square_thumbnail', ['alt' => $alt], $file), ['class' => 'exhibit-item-link thumbnail'], $item);
     else:
         $thumbnail = '';
     endif;
@@ -38,9 +38,9 @@ foreach ($attachments as $attachment):
         $html = '<div class="geolocation-popup">'
               . $header
               . $thumbnail
-              . '<div class="geolocation-popup-title">' . $titleLink . '</div>'
+              . '<div class="geolocation-popup-meta"><div class="geolocation-popup-title">' . $titleLink . '</div>'
               . $caption
-              . '</div>';
+              . '</div></div>';
         $locations[] = [
             'geometry_json' => $location->geometry_json,
             'html' => $html,

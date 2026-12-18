@@ -47,8 +47,9 @@
     cursor: not-allowed;
 }
 
-.geolocation-popup .exhibit-item-caption {
+.geolocation-popup-meta {
     overflow-y: auto;
+    margin-top: 10px;
     padding-right: 10px;
     margin-right: -10px;
 }
