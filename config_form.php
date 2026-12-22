@@ -1,6 +1,6 @@
 <?php $view = get_view(); ?>
 <fieldset>
-<legend><?php echo __('General Settings'); ?></legend>
+<legend><h2><?php echo __('General Settings'); ?></h2></legend>
 
 <div class="field">
     <div class="two columns alpha">
@@ -124,7 +124,7 @@
         <p class="explanation">
         <?php
         echo __('Stamen basemaps are hosted by Stadia Maps, and Geolocation authorizes them by registered domain rather than by API key. Register this site\'s domain with a Stadia account at %s.',
-            '<a target="_blank" href="https://client.stadiamaps.com/signup/">https://client.stadiamaps.com/signup/</a>'
+            '<a target="_blank" href="https://client.stadiamaps.com/signup/">Stadia Maps signup <span class="sr-only">(external link)</span></a>'
         );
         ?>
         </p>
