@@ -171,6 +171,9 @@ img.leaflet-marker-shadow {
 .geolocation-popup .view-item,
 .geolocation-popup .exhibit-item-link {
     color: #0071a7 !important;
+    font-size: 16px;
+    display: inline-block;
+    margin: 2px 0;
 }
 .geolocation-popup .view-item:hover,
 .geolocation-popup .view-item:focus,
