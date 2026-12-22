@@ -111,21 +111,21 @@
 					options: {
 						attribution:
 							'{attribution.OpenStreetMap}, ' +
-							'Tiles style by <a href="https://www.hotosm.org/" target="_blank">Humanitarian OpenStreetMap Team</a> ' +
-							'hosted by <a href="https://openstreetmap.fr/" target="_blank">OpenStreetMap France</a>'
+							'Tiles style by <a href="https://www.hotosm.org/" target="_blank">Humanitarian OpenStreetMap Team <span class="sr-only">(external link)</span></a> ' +
+							'hosted by <a href="https://openstreetmap.fr/" target="_blank">OpenStreetMap France <span class="sr-only">(external link)</span></a>'
 					}
 				},
 				BZH: {
 					url: 'https://tile.openstreetmap.bzh/br/{z}/{x}/{y}.png',
 					options: {
-						attribution: '{attribution.OpenStreetMap}, Tiles courtesy of <a href="http://www.openstreetmap.bzh/" target="_blank">Breton OpenStreetMap Team</a>',
+						attribution: '{attribution.OpenStreetMap}, Tiles courtesy of <a href="http://www.openstreetmap.bzh/" target="_blank">Breton OpenStreetMap Team <span class="sr-only">(external link)</span></a>',
 						bounds: [[46.2, -5.5], [50, 0.7]]
 					}
 				},
 				CAT: {
 					url: 'https://tile.openstreetmap.bzh/ca/{z}/{x}/{y}.png',
 					options: {
-						attribution: '{attribution.OpenStreetMap}, Tiles courtesy of <a href="https://www.openstreetmap.cat" target="_blank">Breton OpenStreetMap Team</a>',
+						attribution: '{attribution.OpenStreetMap}, Tiles courtesy of <a href="https://www.openstreetmap.cat" target="_blank">Breton OpenStreetMap Team <span class="sr-only">(external link)</span></a>',
 					}
 				}
 			}
@@ -199,8 +199,8 @@
 				minZoom: 0,
 				maxZoom: 20,
 				attribution:
-					'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps</a> ' +
-					'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles</a> ' +
+					'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps <span class="sr-only">(external link)</span></a> ' +
+					'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles <span class="sr-only">(external link)</span></a> ' +
 					'{attribution.OpenStreetMap}',
 				variant: 'alidade_smooth',
 				ext: 'png'
@@ -212,8 +212,8 @@
 					options: {
 						attribution:
 						  '&copy; CNES, Distribution Airbus DS, © Airbus DS, © PlanetObserver (Contains Copernicus Data) | ' +
-							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps</a> ' +
-							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles</a> ' +
+							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles <span class="sr-only">(external link)</span></a> ' +
 							'{attribution.OpenStreetMap}',
 						variant: 'alidade_satellite',
 						ext: 'jpg',
@@ -224,9 +224,9 @@
 				StamenToner: {
 					options: {
 						attribution:
-							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps</a> ' +
-							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design</a> ' +
-							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles</a> ' +
+							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles <span class="sr-only">(external link)</span></a> ' +
 							'{attribution.OpenStreetMap}',
 						variant: 'stamen_toner'
 					}
@@ -234,9 +234,9 @@
 				StamenTonerBackground: {
 					options: {
 						attribution:
-							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps</a> ' +
-							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design</a> ' +
-							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles</a> ' +
+							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles <span class="sr-only">(external link)</span></a> ' +
 							'{attribution.OpenStreetMap}',
 						variant: 'stamen_toner_background'
 					}
@@ -244,9 +244,9 @@
 				StamenTonerLines: {
 					options: {
 						attribution:
-							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps</a> ' +
-							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design</a> ' +
-							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles</a> ' +
+							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles <span class="sr-only">(external link)</span></a> ' +
 							'{attribution.OpenStreetMap}',
 						variant: 'stamen_toner_lines'
 					}
@@ -254,9 +254,9 @@
 				StamenTonerLabels: {
 					options: {
 						attribution:
-							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps</a> ' +
-							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design</a> ' +
-							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles</a> ' +
+							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles <span class="sr-only">(external link)</span></a> ' +
 							'{attribution.OpenStreetMap}',
 						variant: 'stamen_toner_labels'
 					}
@@ -264,9 +264,9 @@
 				StamenTonerLite: {
 					options: {
 						attribution:
-							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps</a> ' +
-							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design</a> ' +
-							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles</a> ' +
+							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles <span class="sr-only">(external link)</span></a> ' +
 							'{attribution.OpenStreetMap}',
 						variant: 'stamen_toner_lite'
 					}
@@ -274,9 +274,9 @@
 				StamenTonerDark: {
 					options: {
 						attribution:
-							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps</a> ' +
-							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design</a> ' +
-							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles</a> ' +
+							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles <span class="sr-only">(external link)</span></a> ' +
 							'{attribution.OpenStreetMap}',
 						variant: 'stamen_toner_dark'
 					}
@@ -284,9 +284,9 @@
 				StamenTonerBlacklite: {
 					options: {
 						attribution:
-							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps</a> ' +
-							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design</a> ' +
-							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles</a> ' +
+							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles <span class="sr-only">(external link)</span></a> ' +
 							'{attribution.OpenStreetMap}',
 						variant: 'stamen_toner_blacklite'
 					}
@@ -295,9 +295,9 @@
 					url: 'https://tiles.stadiamaps.com/tiles/{variant}/{z}/{x}/{y}.{ext}',
 					options: {
 						attribution:
-							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps</a> ' +
-							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design</a> ' +
-							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles</a> ' +
+							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles <span class="sr-only">(external link)</span></a> ' +
 							'{attribution.OpenStreetMap}',
 						variant: 'stamen_watercolor',
 						ext: 'jpg',
@@ -308,9 +308,9 @@
 				StamenTerrain: {
 					options: {
 						attribution:
-							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps</a> ' +
-							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design</a> ' +
-							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles</a> ' +
+							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles <span class="sr-only">(external link)</span></a> ' +
 							'{attribution.OpenStreetMap}',
 						variant: 'stamen_terrain',
 						minZoom: 0,
@@ -320,9 +320,9 @@
 				StamenTerrainBackground: {
 					options: {
 						attribution:
-							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps</a> ' +
-							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design</a> ' +
-							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles</a> ' +
+							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles <span class="sr-only">(external link)</span></a> ' +
 							'{attribution.OpenStreetMap}',
 						variant: 'stamen_terrain_background',
 						minZoom: 0,
@@ -332,9 +332,9 @@
 				StamenTerrainLabels: {
 					options: {
 						attribution:
-							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps</a> ' +
-							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design</a> ' +
-							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles</a> ' +
+							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles <span class="sr-only">(external link)</span></a> ' +
 							'{attribution.OpenStreetMap}',
 						variant: 'stamen_terrain_labels',
 						minZoom: 0,
@@ -344,9 +344,9 @@
 				StamenTerrainLines: {
 					options: {
 						attribution:
-							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps</a> ' +
-							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design</a> ' +
-							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles</a> ' +
+							'&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://www.stamen.com/" target="_blank">Stamen Design <span class="sr-only">(external link)</span></a> ' +
+							'&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles <span class="sr-only">(external link)</span></a> ' +
 							'{attribution.OpenStreetMap}',
 						variant: 'stamen_terrain_lines',
 						minZoom: 0,
@@ -411,7 +411,7 @@
 			url: 'https://tile.jawg.io/{variant}/{z}/{x}/{y}{r}.png?access-token={accessToken}',
 			options: {
 				attribution:
-					'<a href="https://jawg.io" title="Tiles Courtesy of Jawg Maps" target="_blank">&copy; <b>Jawg</b>Maps</a> ' +
+					'<a href="https://jawg.io" title="Tiles Courtesy of Jawg Maps" target="_blank">&copy; <b>Jawg</b>Maps <span class="sr-only">(external link)</span></a> ' +
 					'{attribution.OpenStreetMap}',
 				minZoom: 0,
 				maxZoom: 22,
@@ -434,9 +434,9 @@
 			url: 'https://api.mapbox.com/styles/v1/{id}/tiles/{z}/{x}/{y}{r}?access_token={accessToken}',
 			options: {
 				attribution:
-					'&copy; <a href="https://www.mapbox.com/about/maps/" target="_blank">Mapbox</a> ' +
+					'&copy; <a href="https://www.mapbox.com/about/maps/" target="_blank">Mapbox <span class="sr-only">(external link)</span></a> ' +
 					'{attribution.OpenStreetMap} ' +
-					'<a href="https://www.mapbox.com/map-feedback/" target="_blank">Improve this map</a>',
+					'<a href="https://www.mapbox.com/map-feedback/" target="_blank">Improve this map <span class="sr-only">(external link)</span></a>',
 				tileSize: 512,
 				maxZoom: 18,
 				zoomOffset: -1,
@@ -448,7 +448,7 @@
 			url: 'https://api.maptiler.com/maps/{variant}/{z}/{x}/{y}{r}.{ext}?key={key}',
 			options: {
 				attribution:
-					'<a href="https://www.maptiler.com/copyright/" target="_blank">&copy; MapTiler</a> <a href="https://www.openstreetmap.org/copyright" target="_blank">&copy; OpenStreetMap contributors</a>',
+					'<a href="https://www.maptiler.com/copyright/" target="_blank">&copy; MapTiler</a> <a href="https://www.openstreetmap.org/copyright" target="_blank">&copy; OpenStreetMap contributors <span class="sr-only">(external link)</span></a>',
 				variant: 'streets',
 				ext: 'png',
 				key: '<insert your MapTiler Cloud API key here>',
@@ -506,7 +506,7 @@
 				variant: 'basic',
 				maxZoom: 22,
 				attribution:
-					'<a href="https://tomtom.com" target="_blank">&copy;  1992 - ' + new Date().getFullYear() + ' TomTom.</a> ',
+					'<a href="https://tomtom.com" target="_blank">&copy;  1992 - ' + new Date().getFullYear() + ' TomTom. <span class="sr-only">(external link)</span></a> ',
 				subdomains: 'abcd',
 				style: 'main',
 				ext: 'png',
