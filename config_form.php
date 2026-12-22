@@ -138,7 +138,7 @@
         <p class="explanation">
         <?php
         echo __('CARTO requires an API key for its basemaps. Without one the tiles are watermarked, so Geolocation displays the default basemap instead. Request a key at %s.',
-            '<a target="_blank" href="https://carto.com/basemaps/apikey/">https://carto.com/basemaps/apikey/</a>'
+            '<a target="_blank" href="https://carto.com/basemaps/apikey/">Carto\'s key request form <span class="sr-only">(external link)</span></a>'
         );
         ?>
         </p>
@@ -153,7 +153,7 @@
         <p class="explanation">
         <?php
         echo __('Mapbox access token. A token is required when Mapbox is selected as the basemap. Get your token at %s.',
-            '<a target="_blank" href="https://www.mapbox.com/account/access-tokens/">https://www.mapbox.com/account/access-tokens/</a>'
+            '<a target="_blank" href="https://www.mapbox.com/account/access-tokens/">Mapbox <span class="sr-only">(external link)</span></a>'
         );
         ?>
         </p>
